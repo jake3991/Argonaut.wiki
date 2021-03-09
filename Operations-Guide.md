@@ -6,15 +6,15 @@ This checklist is to be completed before the BlueROV is placed in the water. Thi
 
 1. Verify power supply is in the OFF position (rotated counter clockwise) and batteries are not plugged in
 2. Check the following
-* All thrusters are properly attached
-* The forward end of each bottle, ensure that it is tightly closed
-* All bottles are properly attached to the frame
-* All bolts are tight around the frame
-* Skids are free of damage
-* All sensor mountings are tight
-* Lifting sling is properly attached
-* All cable penetrators are tight and vent seals have both O-rings
-* Tether is properly mounted to frame
+    * All thrusters are properly attached
+    * The forward end of each bottle, ensure that it is tightly closed
+    * All bottles are properly attached to the frame
+    * All bolts are tight around the frame
+    * Skids are free of damage
+    * All sensor mountings are tight
+    * Lifting sling is properly attached
+    * All cable penetrators are tight and vent seals have both O-rings
+    * Tether is properly mounted to frame
 3. Check battery voltage, recommended starting voltage is anywhere above 15 volts. 
 4. Proceed with “unit startup procedure”
 5. Check main bottle seal and main bottle vent, item #1
@@ -31,9 +31,9 @@ This checklist is to be completed before the BlueROV is placed in the water. Thi
 # Unit startup procedure:
 1. Perform visual inspection of unit. Check all o-rings, seals and vents. Ensure tether is properly secured to unit. 
 2. Connect power on main bottle and seal the main battery bottle. There will be an audible tone on startup. Main battery bottle vent is shown as item 2.
-3. Verify that the navigation bottle power switch is in the off positon (rotated counter clockwise). Connect navigation bottle power and seal navigation battery bottle. See item 3, 4 and 5. 
+3. Verify that the navigation bottle power switch is in the off position (rotated counter clockwise). Connect navigation bottle power and seal navigation battery bottle. See item 3, 4 and 5. 
 4. Connect tether reel jumper line to interface box, connect interface box USB to surface computer.
-5. Turn navigation bottle power switch (item 4) to the on position. You should see a small light on the Jetson and the ethernet hub. The DVL will start pinging after about 10 seconds. 
+5. Turn navigation bottle power switch (item 4) to the on position. You should see a small light on the Jetson and the Ethernet hub. The DVL will start pinging after about 10 seconds. 
 6. SSH in to the jetson using the command, the password is 123
 ```
 ssh rov2@192.168.2.1
