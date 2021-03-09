@@ -1,34 +1,10 @@
-Installation Guide
-
-In order to install the BlueROV driver system you will need the following 
-
 # Installation
-
-```
-rosdep install --from-paths src --ignore-src -r -y
-
-# MAVProxy and QGroundControl will automatically be installed when calling
-# rosrun bluerov_launch mavproxy.sh
-# rosrun bluerov_launch qgc.sh
-```
-
-# Build workspace
-
-```
-$ mkdir -p WORKSPACE/src
-$ cd WORKSPACE
-$ catkin init
-$ catkin config --merge-devel
-$ catkin config --cmake-args -DCMAKE_BUILD_TYPE=Releas
-```
-
-# Manual installation
 
 ## Dependencies
 
 ```
 #sudo apt-get install python-pip
-sudo pip install catkin_tools mavproxy pymavlink scipy
+sudo pip install catkin_tools mavproxy pymavlink scipy cv2
 
 # install ROS dependencies
 sudo apt-get install ros-DISTRO-joy ros-DISTRO-cv-bridge
@@ -52,3 +28,15 @@ To install QGroundControl for Ubuntu Linux 16.04 LTS or later, Download [QGround
 chmod +x ./QGroundControl.AppImage
 sudo mv ./QGroundControl.AppImage /usr/local/bin/QGroundControl.AppImage
 ```
+
+# Build workspace
+
+```
+$ mkdir -p WORKSPACE/src
+$ cd WORKSPACE/src
+$ git clone REPO
+$ cd ..
+$ catkin_make
+```
+
+
