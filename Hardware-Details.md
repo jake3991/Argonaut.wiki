@@ -9,6 +9,7 @@ The platoform is based on the BlueROV2-Heavy kit. In order to accomadate the ext
 
 
 Below is a diagram of the electrical system. 
+![](https://github.com/jake3991/Argonaut/blob/master/images/BlueROV2%20Electrical%20Diagram-BlueROV2%20v2.png)
 
 
 
