@@ -10,7 +10,7 @@ Power up the platform:
 ```
 ssh rov2@192.168.2.1
 ```
-7. Navigate the the desktop and call the start script. This shell script will set all parameters and call the roslaunch file for all sensors. You can edit this launch file in the code repo on the desktop. 
+7. Navigate to the desktop and call the start script. This shell script will set all parameters and call the roslaunch file for all sensors. You can edit this launch file in the code repo on the desktop. 
 ```
 ./start.sh
 ```
