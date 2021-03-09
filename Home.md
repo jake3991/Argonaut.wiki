@@ -15,3 +15,7 @@ Camera Package
 Wiring plots
 
 troubleshooting guide
+
+operations guide
+
+operations checklists
