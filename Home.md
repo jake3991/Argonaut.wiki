@@ -11,3 +11,7 @@ IMU Package
 Pressure Sensor Package
 
 Camera Package
+
+Wiring plots
+
+troubleshooting guide
