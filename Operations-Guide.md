@@ -5,7 +5,7 @@ Power up the platform:
 2. Connect power on main bottle and seal the main battery bottle. There will be an audible tone on startup. See checklist 1.
 3. Connect navigation bottle power and seal navigation battery bottle. See checklist 2. 
 4. Connect tether reel jumper line to interface box, connect interface box USB to surface computer.
-5. Turn navigation bottle power switch to the on position. You should see a small light on the Jetson and the ethernet hub. 
+5. Turn navigation bottle power switch to the on position. You should see a small light on the Jetson and the ethernet hub. The DVL will start pinging after about 10 seconds. 
 6. SSH in to the jetson using the command, the password is 123
 ```
 ssh rov2@192.168.2.1
@@ -14,3 +14,5 @@ ssh rov2@192.168.2.1
 ```
 ./start.sh
 ```
+8. Verify clean startup, check for errors on rov2 terminal. You should hear the DVL stop, then start pinging again. 
+9. Call the launch file on the surface computer. 
