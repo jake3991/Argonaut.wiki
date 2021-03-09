@@ -1,6 +1,6 @@
 This document serves as guide to using the platform in the field. Please note that "item N" refers to the attached refernce image. 
 
-Unit startup procedure:
+# Unit startup procedure:
 1. Perform visual inspection of unit. Check all o-rings, seals and vents. Ensure tether is properly secured to unit. 
 2. Connect power on main bottle and seal the main battery bottle. There will be an audible tone on startup. Main battery bottle vent is shown as item 1.
 3. Verify that the navigation bottle power switch is in the off positon. Connect navigation bottle power and seal navigation battery bottle. See item 3, 4 and 5. 
