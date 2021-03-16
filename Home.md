@@ -1,1 +1,1 @@
-Welcome to the BlueROV2-Heavy wiki page! Here we document the platform. See the wiki summary on the right-hand sidebar for the detailed documentation.
+Welcome to the BlueROV2-Heavy wiki page. Here we document the platform. See the wiki summary on the right-hand sidebar for the detailed documentation.
