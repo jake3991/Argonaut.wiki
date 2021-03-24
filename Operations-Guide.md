@@ -36,7 +36,7 @@ This checklist is to be completed before the BlueROV is placed in the water. Thi
 5. Turn navigation bottle power switch (item 4) to the on position. You should see a small light on the Jetson and the Ethernet hub. The DVL will start pinging after about 10 seconds. 
 6. SSH in to the jetson using the command, the password is 123
 ```
-ssh rov2@192.168.2.1
+ssh rov2@192.168.2.10
 ```
 7. Navigate to the desktop and call the start script. This shell script will set all parameters and call the roslaunch file for all sensors. You can edit this launch file in the code repo on the desktop. 
 ```
