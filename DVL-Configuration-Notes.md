@@ -26,11 +26,7 @@ CBTFILT 0.000,0.000,10,1.000,0      | 0, 0: disable low pass filtering
 
 CBTBL[0] 0.10,10.00                 | 0.1, 10.0: ignore distance for the Bottom Track ping
 
-CBTST[0] 0.900,10.000,10.000        | 0.9: Correlation threshold
-
-                                    | 10.0: Error Velocity threshold
-
-                                    | 10.0: Velocity threshold
+CBTST[0] 0.900,10.000,10.000        | 0.9: Correlation threshold 10.0: Error Velocity threshold 10.0: Velocity threshold
 
 CWTON[0] 0                          | 0: disable water profiling
 
