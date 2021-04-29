@@ -1,5 +1,6 @@
-DP600 System Configuration:
+# DP600 System Configuration:
 
+# Do NOT REPEAT NOT change these parameters
 Mode DVL                            | ---
 
 Sim 0                               | ---
@@ -57,3 +58,18 @@ C485G 0.05                          | --- ???
 CTRIG 0,-1807677180                 | --- no trigger
 
 COUTTRIG 0                          | ---
+
+# You may change these parameters, but tread lightly you have been warned
+
+CEI 00:00:00.20                     | 5Hz: output rate
+
+C485OUT 5                           | 5: ASCII DVL format output
+
+CWS 35.00                           | Water Salinity (ppt)
+
+CBTMX[0] 20.00                      | 20.0: maximum depth to search for the bottom
+
+CBTBB[0] 4, 4.000, 30.00, 4         | 4: Transmit Pulse Type and Processing
+4.0: Lag length in vertical meters 30.0: Long Range Narrowband Auto Switch Depth 4: Beam Multiplex
+
+CBTT[0] 20.0,150.0,20.0,8.0         | 20.0: SNR (dB) Shallow Detection Threshold 150.0: Depth(m) Shallow Switch 20.0: SNR(dB) Deep Detection Threshold  8.0: Depth(m) Deep Switch
