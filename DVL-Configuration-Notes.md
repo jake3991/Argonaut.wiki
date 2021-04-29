@@ -33,17 +33,31 @@ CBTST[0] 0.900,10.000,10.000        | 0.9: Correlation threshold
                                     | 10.0: Velocity threshold
 
 CWTON[0] 0                          | 0: disable water profiling
+
 CWSSC 1,1,0,2                       | 1,1,0,2: internal calculation of sound speed (only need salinity input)
+
 CWT 15.00                           | ---: use internal temperature sensor
+
 CTD 0.00                            | ---: use internal pressure sensor
+
 CWSS 1500.00                        | ---: use internal calibration
+
 CHO 0.00,0.00,0.00                  | ---
+
 CHS 1                               | ---
+
 CTS 1                               | ---
+
 CVSF[0] 1.000,1.000                 | ---: velocity scale factor (don't know)
+
 C232B   9600,8,0,1                  | ---
+
 C485B 115200,8,0,1                  | 115100,8,0,1: serial setting
+
 C422B 115200,8,0,1                  | ---
+
 C485G 0.05                          | --- ???
+
 CTRIG 0,-1807677180                 | --- no trigger
+
 COUTTRIG 0                          | ---
