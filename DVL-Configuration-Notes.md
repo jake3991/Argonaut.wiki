@@ -9,14 +9,23 @@ CEPO 3                              | 3: 600 kHz 4 beam 20 degree piston
 CERECORD 0,0                        | 0,0: disable internal recording
 
 CEAUTOSTART 3                       | 5: disable autostart
+
 C232OUT 0                           | 0: disable 232 output
+
 C422OUT 0                           | 0: disable 422 output
+
 CMACOUT 0                           | ---
+
 CUDPOUT 0                           | ---
+
 CBTON[0] 1                          | 1: turn on bottom tracking 
+
 CBTTBP[0] 0.13                      | 0.13s: create a pause between the Water Profile and Bottom Track ping
+
 CBTFILT 0.000,0.000,10,1.000,0      | 0, 0: disable low pass filtering
+
 CBTBL[0] 0.10,10.00                 | 0.1, 10.0: ignore distance for the Bottom Track ping
+
 CBTST[0] 0.900,10.000,10.000        | 0.9: Correlation threshold
 
                                     | 10.0: Error Velocity threshold
