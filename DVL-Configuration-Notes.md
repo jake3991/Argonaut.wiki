@@ -1,8 +1,13 @@
 DP600 System Configuration:
+
 Mode DVL                            | ---
+
 Sim 0                               | ---
+
 CEPO 3                              | 3: 600 kHz 4 beam 20 degree piston  
+
 CERECORD 0,0                        | 0,0: disable internal recording
+
 CEAUTOSTART 3                       | 5: disable autostart
 C232OUT 0                           | 0: disable 232 output
 C422OUT 0                           | 0: disable 422 output
