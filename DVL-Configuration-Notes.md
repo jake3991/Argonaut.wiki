@@ -74,3 +74,9 @@ CBTBB[0] 4, 4.000, 30.00, 4         | 4: Transmit Pulse Type and Processing
 4.0: Lag length in vertical meters 30.0: Long Range Narrowband Auto Switch Depth 4: Beam Multiplex
 
 CBTT[0] 20.0,150.0,20.0,8.0         | 20.0: SNR (dB) Shallow Detection Threshold 150.0: Depth(m) Shallow Switch 20.0: SNR(dB) Deep Detection Threshold  8.0: Depth(m) Deep Switch
+
+# After setting parameters make sure to check and save the config
+
+CSHOW       |Display the config
+
+CSAVE       |Save the config
