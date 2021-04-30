@@ -1,4 +1,5 @@
 # DP600 System Configuration:
+The Rowe DVL does not work out of the box. It requires several parameters to be set. It is recommended that these parameters are set via pulse, the windows application from Rowe. 
 
 # Do NOT REPEAT NOT change these parameters
 Mode DVL                            | ---
@@ -59,11 +60,11 @@ CTRIG 0,-1807677180                 | --- no trigger
 
 COUTTRIG 0                          | ---
 
+CDVL                                |This sets the output format and function mode
+
 # You may change these parameters, but tread lightly you have been warned
 
 CEI 00:00:00.20                     | 5Hz: output rate
-
-C485OUT 5                           | 5: ASCII DVL format output
 
 CWS 35.00                           | Water Salinity (ppt)
 
