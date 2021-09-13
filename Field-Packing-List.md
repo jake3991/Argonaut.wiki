@@ -9,3 +9,4 @@
 9. Recovery line with open hook
 10. Small tool kit  
 11. Laptop sun shade
+12. Batteries 
