@@ -8,3 +8,4 @@
 8. surface machine and charger
 9. Recovery line with open hook
 10. Small tool kit  
+11. Laptop sun shade
