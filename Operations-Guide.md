@@ -4,7 +4,7 @@ This document serves as guide to using the platform in the field. Please note th
 # Short Pre-deployment checklist:
 This checklist is to be completed before the BlueROV is placed in the water. This checklist is to be completed by exactly two people. One person checking the unit, with another verifying the others' work. A printable version can be found [here.](https://github.com/jake3991/Argonaut/blob/master/images/BlueROV%20Pre%20Deployment%20Checklist.pdf)
 
-1. Verify power supply is in the OFF position (rotated counter clockwise) and batteries are not plugged in
+1. Verify navigation power supply is in the OFF position (item #4 rotated counter clockwise) and batteries are not plugged in
 2. All thrusters are properly attached
 3. The forward end of each bottle, ensure that it is tightly closed
 4. All bottles are properly attached to the frame
@@ -30,7 +30,7 @@ This checklist is to be completed before the BlueROV is placed in the water. Thi
 1. Connect power on main bottle and close the main battery bottle. There will be an audible tone on startup. Insert main battery bottle vent, item #2.
 2. Verify that the navigation bottle power switch (item #4) is in the off position (rotated counter-clockwise). Connect navigation bottle power and close navigation battery bottle. Insert navigation battery bottle vent, item #5. 
 3. Connect tether reel jumper line to interface box, connect interface box USB to surface computer.
-4. Turn navigation bottle power switch (item 4) to the on position by rotating counter clockwise. You should see a small light on the Jetson and the Ethernet hub. The DVL will start pinging after about 10 seconds. Note that acoustic sensors should not be run for more that 5 minutes in air. 
+4. Turn navigation bottle power switch (item #4) to the on position by rotating counter clockwise. You should see a small light on the Jetson and the Ethernet hub. The DVL will start pinging after about 10 seconds. Note that acoustic sensors should not be run for more that 5 minutes in air. 
 5. SSH in to the jetson using the command, the password is 123
 ```
 ssh rov2@192.168.2.10
@@ -41,6 +41,6 @@ ssh rov2@192.168.2.10
 ```
 7. Verify clean startup, check for errors on rov2 terminal. You should hear the DVL stop, then start pinging again. 
 8. Call the launch file on the surface computer. 
-9. Proceed with the remaining items in the short pre-deployment checklist 
+9. Proceed with the remaining items in the short pre-deployment checklist starting at line 12.
 
 ![](https://github.com/jake3991/Argonaut/blob/master/images/diagram.png)
