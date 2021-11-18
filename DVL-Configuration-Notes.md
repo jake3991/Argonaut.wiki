@@ -77,6 +77,16 @@ CBTT[0] 20.0,150.0,20.0,8.0         | 20.0: SNR (dB) Shallow Detection Threshold
 
 # After setting parameters make sure to check and save the config
 
+Note that in order to change parameters you will need to stop the DVL pinging
+
 CSHOW       |Display the config
 
 CSAVE       |Save the config
+
+#  DVL configurations
+
+Note that these configurations are subject to the VCS. Please ensure that when you log changes, they are actually what the DVL configuration is by using the Pulse command CSHOW. 
+
+We have two DVLs 
+- DVL 1 - configured for general use over a wide range of water depths
+- DVL 2 - configured for shallow water, 2 meters or less with standoff as low as 30cm
