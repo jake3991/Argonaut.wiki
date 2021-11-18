@@ -88,5 +88,5 @@ CSAVE       |Save the config
 Note that these configurations are subject to the VCS. Please ensure that when you log changes, they are actually what the DVL configuration is by using the Pulse command CSHOW. 
 
 We have two DVLs 
-- DVL 1 - configured for general use over a wide range of water depths
-- DVL 2 - configured for shallow water, 2 meters or less with standoff as low as 30cm
+- DVL 1 - configured for general use over a wide range of water depths [link to config](https://github.com/jake3991/Argonaut/blob/master/rti_dvl/configs/DVL_1_config.txt)
+- DVL 2 - configured for shallow water, 2 meters or less with standoff as low as 30cm [link to config](https://github.com/jake3991/Argonaut/blob/master/rti_dvl/configs/DVL_2_config.txt)
