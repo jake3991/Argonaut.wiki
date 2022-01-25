@@ -3,25 +3,12 @@
 ## BlueROV2
 
 ### USB devices 
-
-Create serial rules for devices in `/etc/udev/rules.d/99-usb-serial.rules`, which is intended to set up a consistent device name. The attributes can be found by `udevadm info`, e.g.,  `udevadm info -a /dev/ttyUSB0 | grep 'idVendor' | head -n1`.
-
+There are three USB devices onboard the robot. VN100-IMU, KVH-1760-FOG and Rowe-DVL. Do not refer to these sensor's USB ports in the standard way (/dev/ttyUSB...) instead run the following command:
 ```
-SUBSYSTEM=="tty", ATTRS{idVendor}=="0856", ATTRS{idProduct}=="ac11", ATTRS{serial}=="BB9O7S8F", SYMLINK+="rowe_dvl", MODE="0777"
-SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="A703G09Z", SYMLINK+="rowe_dvl", MODE="0777"
+ll /dev/serial/by-id/
 ```
+The output will be mappings from serial device file (/dev/ttyUSB...) to unique device IDs. When you configure sensor drivers, use these device IDs in place of serial ports such as "/dev/ttyUSB0." This creates consistency across reboots for USB-device indexing.   
 
-### Remote serial ports
-
-ssh to `pi@192.169.2.2` and add the following lines to `companion/.companion.rc` to enable virtual serial ports over TCP.
-
-- DVL: 14660
-- IMU: 14661
-
-```
-socat tcp-listen:14661,reuseaddr,fork,ignoreeof file:/dev/ttyAMA0,nonblock,waitlock=/var/run/ttyAMA0.lock,b115200,raw,echo=0 &
-socat tcp-listen:14660,reuseaddr,fork file:/dev/rowe_dvl,nonblock,waitlock=/var/run/rowe_dvl.lock,b115200,raw,echo=0 &
-```
 
 ### Disable camera
 
