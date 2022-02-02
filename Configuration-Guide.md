@@ -28,6 +28,9 @@ sudo -H -u pi screen -dm -S video $COMPANION_DIR/tools/streamer.py
 - Oculus M750d: `192.168.2.3`
 - Oculus M120d: `192.168.2.4`
 
+Set the Jetson-nano to have a static IP address using the following commands
+- ToDO fill this in
+
 
 ### QGroundControl
 
