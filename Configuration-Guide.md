@@ -28,8 +28,24 @@ sudo -H -u pi screen -dm -S video $COMPANION_DIR/tools/streamer.py
 - Oculus M750d: `192.168.2.3`
 - Oculus M120d: `192.168.2.4`
 
-Set the Jetson-nano to have a static IP address using the following commands
-- ToDO fill this in
+Set the Jetson-nano to have a static IP address using the following commands: 
+- Create a ethernet static connection file (Most common ethernet connection name is eth0):
+```
+cd ~/../../etc/network/interfaces.d
+sudo gedit eth0
+```
+- Copy and paste this text in file:
+```
+auto eth0
+iface eth0 inet static
+	address 10.42.0.8           # IP address you want to assign the Jetson
+	netmask 255.255.255.0
+	broadcast 10.42.0.255
+ 	gateway 10.42.0.1            # IP address from your desktop computer (Make sure both computers have same subnet)
+```
+- Reboot Jetson
+- If you want Desktop computer to share internet connection with Jetson: 
+  - Create a new ethernet connection on desktop. In IP4 settings enable "share with other devices".
 
 
 ### QGroundControl
