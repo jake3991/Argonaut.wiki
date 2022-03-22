@@ -47,6 +47,20 @@ iface eth0 inet static
 - If you want Desktop computer to share internet connection with Jetson: 
   - Create a new ethernet connection on desktop. In IP4 settings enable "share with other devices".
 
+### Chrony time sync
+We use chrony to keep the surface machine and jetson clocks synced. 
+
+chrony config location jetson
+
+```
+/etc/chrony/chrony.conf 
+```
+
+restart chrony
+```
+systemctl restart chrony
+```
+
 
 ### QGroundControl
 
