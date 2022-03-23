@@ -48,17 +48,23 @@ iface eth0 inet static
   - Create a new ethernet connection on desktop. In IP4 settings enable "share with other devices".
 
 ### Chrony time sync
-We use chrony to keep the surface machine and jetson clocks synced. 
+We use chrony to keep the surface machine and jetson clocks synced. You will find the config files in the following location https://github.com/jake3991/Argonaut/tree/master/bluerov_launch/chrony_config. 
 
-chrony config location jetson
-
+Chrony config files are stored in the following directory. 
 ```
 /etc/chrony/chrony.conf 
 ```
 
+Some helpful commands
+ 
 restart chrony
 ```
 systemctl restart chrony
+```
+
+Check chrony status (on jetson)
+```
+chronyc sourcestats -v
 ```
 
 
