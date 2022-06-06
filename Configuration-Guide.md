@@ -69,6 +69,10 @@ chronyc sourcestats -v
 
 
 ### QGroundControl
+- Note that we use an older version of Qground control, Companion and ArduSub due to a bug creating a safety issue in depth hold mode. We use the following software versions
+    - Companion 17
+    - QGroundcontrol 3.5.2
+    - ArduSub <FILL IN>
 
 - In General, disable auto connect to UDP and add two UDP Comm Links on ports 14550 and 14551.
     - Use 14551 with ROS as the messages are directed to 14551 (see [mavproxy.sh](./bluerov_launch/scripts/mavproxy.sh)).
