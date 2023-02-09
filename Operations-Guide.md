@@ -44,3 +44,49 @@ ssh rov2@192.168.2.10
 9. Proceed with the remaining items in the short pre-deployment checklist starting at line 12.
 
 ![](https://github.com/jake3991/Argonaut/blob/master/images/diagram.png)
+
+# Software test
+
+1. SSH into Jetson 
+```
+ssh rov2@192.168.2.8
+```
+- Wait for DVL
+- Check connections
+- Wait for DVL
+
+2. Check Topics
+``` rostopic echo ```
+- /gyro
+- /sonar_oculus_node/M750d/ping
+- /sonar_oculus_node/M1200d/ping
+- /vector_nav/IMU
+- /rti/body_velocity/raw
+
+3. Launch bluerov
+```
+roslaunch bluerov_launch SurfaceComputer.launch
+```
+- Check pressure sensor:
+```
+rostopic echo /bar30/depth/raw
+```
+
+4. Open QGroundControl
+- Establish communication: 53 - connect commlinks
+- Calibrate pressure sensor
+- Verify depth hold mode
+
+5. Launch sonar SLAM
+- Run oculus viewer
+```
+rosrun sonar_oculus oculus_viewer.py M1200d
+```
+- Reconfigure sonar parameters
+```
+rosrun rqt_reconfigure rqt_reconfigure
+```
+- Launch SLAM
+```
+roslaunch bruce_slam slam.launch
+```
