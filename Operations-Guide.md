@@ -51,35 +51,36 @@ ssh rov2@192.168.2.10
 ```
 ssh rov2@192.168.2.8
 ```
-- Wait for DVL
-- Check connections
+- Wait for DVL to start pinging. This may take up to one minute
+2. Call start shell script onboard the jetson
+```
+./start.sh
+```
+- Check connections. Ensure that both the M750d and 1200d log "Connected!" when they start up. 
 - Wait for DVL
 
-2. Check Topics
+3. Launch bluerov on the surface computer
+```
+roslaunch bluerov_launch SurfaceComputer.launch
+
+4. Check Sensor Topics
 ``` rostopic echo ```
-- /gyro
+- /gyro 
 - /sonar_oculus_node/M750d/ping
 - /sonar_oculus_node/M1200d/ping
 - /vector_nav/IMU
 - /rti/body_velocity/raw
+- /bar30/depth/raw
 
-3. Launch bluerov
-```
-roslaunch bluerov_launch SurfaceComputer.launch
-```
-- Check pressure sensor:
-```
-rostopic echo /bar30/depth/raw
-```
-
-4. Open QGroundControl
+5. Open QGroundControl
 - Establish communication: 53 - connect commlinks
 - Calibrate pressure sensor
-- Verify depth hold mode
+- Verify depth hold mode. NEVER EVER ARM THE VEHICLE IN MANUAL MODE
 
-5. Launch sonar SLAM
+6. Launch sonar SLAM
 - Run oculus viewer
 ```
+rosrun sonar_oculus oculus_viewer.py M750d
 rosrun sonar_oculus oculus_viewer.py M1200d
 ```
 - Reconfigure sonar parameters
