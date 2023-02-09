@@ -62,6 +62,7 @@ ssh rov2@192.168.2.8
 3. Launch bluerov on the surface computer
 ```
 roslaunch bluerov_launch SurfaceComputer.launch
+```
 
 4. Check Sensor Topics
 ``` rostopic echo ```
