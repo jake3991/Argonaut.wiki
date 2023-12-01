@@ -2,6 +2,14 @@
 
 ## BlueROV2
 
+### Jetson Nano Version 
+- Jetson nano 4Gb Version 
+- JetPack 4.6.1 includes [L4T 32.7.1]
+- Cuda 10.2
+
+- Zed Camera 2
+- [ZED SDK for JetPack 4.6.X (L4T 32.7)](https://download.stereolabs.com/zedsdk/4.0/l4t32.7/jetsons)4.0
+
 ### USB devices 
 There are three USB devices onboard the robot. VN100-IMU, KVH-1760-FOG and Rowe-DVL. Do not refer to these sensor's USB ports in the standard way (/dev/ttyUSB...) instead run the following command:
 ```
