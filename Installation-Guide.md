@@ -7,7 +7,7 @@ sudo apt-get -y install python3-dev python3-pip
 sudo pip install catkin_tools mavproxy pymavlink scipy cv2
 
 # install ROS dependencies
-sudo apt-get install ros-DISTRO-joy ros-DISTRO-cv-bridge
+sudo apt-get install ros-DISTRO-joy ros-DISTRO-cv-bridge ros-DISTRO-nav-core ros-DISTRO-cv-bridge ros-DISTRO-tf2-geometry-msgs
 ```
 
 ## QGroundControl
@@ -39,4 +39,8 @@ $ cd ..
 $ catkin_make
 ```
 
+# Troubleshooting
+
+* Intall opencv: ``` sudo apt-get install python-opencv```
+* Project 'cv_bridge' can not find opencv: https://github.com/ros-perception/vision_opencv/issues/345
 
